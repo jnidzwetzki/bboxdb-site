@@ -7,7 +7,11 @@ date: 2016-12-12 22:46:12
 order: 1
 ---
 
-### Version 1.0.0 (release candidate 5) - TBA
+### Version 1.0.0 (release candidate 5) - TBA 
+- New Feature: Support for Java 25 added
+- New Feature: Container images via ghcr (monthly builds, support for arm64)
+- Improvement: Faster CI checks due to support for parallel tests
+- Bugfix: Various bug fixes and stability improvements
 
 ### Version 1.0.0 (release candidate 4) - 01.07.2026
 - New feature: Require Java 17
